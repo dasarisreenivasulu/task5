@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZingShop | Products</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/data.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="products">
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">Zing<span>Shop</span></a>
+      <button class="nav-toggle" aria-label="Toggle navigation">&#9776;</button>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="products.html" class="active">Shop</a>
+        <a href="cart.html">Cart <span id="cart-count" class="cart-count">0</span></a>
+      </nav>
+      <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">🌙</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <h1 class="section-title">Shop All Products</h1>
+
+      <div class="filter-bar">
+        <div class="filters">
+          <select id="filter-category">
+            <option value="all">All Categories</option>
+            <option value="electronics">Electronics</option>
+            <option value="fashion">Fashion</option>
+            <option value="grocery">Groceries</option>
+          </select>
+
+          <select id="sort-by">
+            <option value="default">Sort: Default</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="name-asc">Name: A-Z</option>
+          </select>
+        </div>
+
+        <input type="text" id="product-search" placeholder="Search products..." />
+      </div>
+
+      <div id="products-list" class="grid product-grid">
+        <!-- Filled by JS -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> ZingShop · Built with HTML, CSS & JavaScript</p>
+  </footer>
+</body>
+</html>

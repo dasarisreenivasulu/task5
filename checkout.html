@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZingShop | Checkout</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/data.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="checkout">
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">Zing<span>Shop</span></a>
+      <button class="nav-toggle" aria-label="Toggle navigation">&#9776;</button>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="products.html">Shop</a>
+        <a href="cart.html">Cart <span id="cart-count" class="cart-count">0</span></a>
+      </nav>
+      <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">🌙</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <h1 class="section-title">Checkout</h1>
+      <div class="checkout-grid">
+        <div>
+          <h2>Shipping Details</h2>
+          <form id="checkout-form" novalidate>
+            <div class="form-group">
+              <label for="name">Full Name<span>*</span></label>
+              <input type="text" id="name" name="name" required />
+              <small class="error-msg" data-for="name"></small>
+            </div>
+            <div class="form-group">
+              <label for="email">Email<span>*</span></label>
+              <input type="email" id="email" name="email" required />
+              <small class="error-msg" data-for="email"></small>
+            </div>
+            <div class="form-group">
+              <label for="address">Address<span>*</span></label>
+              <textarea id="address" name="address" rows="3" required></textarea>
+              <small class="error-msg" data-for="address"></small>
+            </div>
+            <div class="form-group">
+              <label for="city">City<span>*</span></label>
+              <input type="text" id="city" name="city" required />
+              <small class="error-msg" data-for="city"></small>
+            </div>
+            <div class="form-group">
+              <label for="zip">ZIP Code<span>*</span></label>
+              <input type="text" id="zip" name="zip" required />
+              <small class="error-msg" data-for="zip"></small>
+            </div>
+            <button type="submit" class="btn primary">Place Order</button>
+            <p id="checkout-status" class="form-status"></p>
+          </form>
+        </div>
+
+        <div>
+          <h2>Order Summary</h2>
+          <div id="checkout-summary" class="checkout-summary">
+            <!-- Filled by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> ZingShop · Built with HTML, CSS & JavaScript</p>
+  </footer>
+</body>
+</html>
